@@ -9,8 +9,8 @@
 ```
 
 There are 3 files that you need to use flicking component.<br>
-First is FE code snippet(code-snippet) that is library, <br>
-second is Effect slide(component-effect-slide) that support to slide effect such as linear, easeIn, <br>
+First, FE code snippet(code-snippet) that is library, <br>
+second, Effect slide(component-effect-slide) that support to slide effect such as linear, easeIn, <br>
 and Gesture reader(component-gesture-reader) that support to read touch event position and return figured whether flick or not.<br>
 
 After 3 files load, create flicking instance. 
