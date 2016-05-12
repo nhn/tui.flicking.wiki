@@ -44,7 +44,7 @@ The root element should have overflow:hidden style and the wrapper element shoul
 
 ```javascript
 // Create
-    var flick = new ne.component.m.Flicking({
+    var flick = new tui.component.m.Flicking({
         element: document.getElementById('flick'), // element(mask element)
         wrapper: document.getElementById('flick-wrap1'), // warpper
         flow: 'horizontal', // direction ('horizontal|vertical)
